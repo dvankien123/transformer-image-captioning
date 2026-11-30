@@ -1,34 +1,34 @@
-data/*
-!data/.gitkeep
-!data/processed/
-!data/raw/
-!data/splits/
-
+# Data
 data/processed/*
 !data/processed/.gitkeep
-
 data/raw/*
 !data/raw/.gitkeep
-
 data/splits/*
 !data/splits/.gitkeep
 
+# Model checkpoints
 checkpoints/*
 !checkpoints/.gitkeep
 
-data/raw/
+# Python & IDE caches
 .idea/
 .vscode/
-.codex/
-AGENTS.md
 __pycache__/
-temp_uploads/
+.pytest_cache/
 
+# Notebooks
 notebooks/.ipynb_checkpoints
+notebooks/split_data.ipynb
 notebooks/train_model.ipynb
+notebooks/train_baseline.ipynb
 
+# Tests
+test/*
+!test/.gitkeep
+
+# Logs & databases
+logs/*
+!logs/.gitkeep
 caption_history.db
 caption_history.db-shm
 caption_history.db-wal
-
-logs/
