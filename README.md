@@ -1,4 +1,4 @@
-# Image Captioning (ViT-B/16 + Transformer Decoder)
+# Transfomer Image Captioning (ViT-B/16 + Transformer Decoder)
 
 An automatic **Image Captioning** system combining **Explainable AI** via **Visual Cross-Attention** visualization and next-word probability distributions, consisting of a Deep Learning model core (**PyTorch**), a REST API service (**FastAPI**), and a Desktop application (**PySide6**).
 
